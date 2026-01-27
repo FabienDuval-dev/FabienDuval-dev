@@ -1,11 +1,36 @@
-- 👋 Hi, I'm @FabienDuval-dev (Fabien Duval)
-- 👀 I love computer science (and physics). I'm interested in many areas of computer science (from hardware to software).
-- I started programming in the 90s, using the BASIC language (QBASIC to be precise).
-- I know the syntax of some languages ​​like C and Python
-- 🌱 I did a training on web development (with Java), and got an official certificate in web development.
-- 💞️ Of course, I would like to try to collaborate on some projects, but I don't think I'm strong enough to be a very good collaborator at the moment.
-I'll start by studying what you've done (and you've done a lot!). I'm making progress and I'll never stop.
-- But for now, I'm preparing for the computer science aggregation. So I won't do any major projects for the moment.
+# @FabienDuval-dev (Fabien Duval)
+
+## Interest centers
+
+> Physics \
+> Computer science \
+> Mathematics \
+> modern languages : English, Chinese, Japanese
+
+## Publications and books
+
+> A thesis in medicine (MD) \
+> A diploma in web development \
+> I wrote four books on Amazon.com (and its French version on Amazon.fr) 
+>    - Physics and Metaphysics 
+>    - The philosophy of happiness 
+>    - Basic sciences and medical 
+>    - Towards a world of peace and happiness
+
+## Computer science
+> I began programming at 12 years old, in QBASIC \
+> I worked the computer science program of  French CPGE 
+>   - Algorithmics 
+>   - Theory of computation 
+>   - Programming in Python, C, and OCaml 
+>
+> Diploma in web development 
+>  - Specialization in Java (back-end in Spring Boot) 
+>  - Currently continuing my training in web development 
+
+## Social media
+> Facebook page \
+> Messenger
 
 <!---
 FabienDuval-dev/FabienDuval-dev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
