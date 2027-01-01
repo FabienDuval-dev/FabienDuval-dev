@@ -20,9 +20,9 @@
 ## Computer science
 > I began programming at 12 years old, in QBASIC \
 > I worked the computer science program of  French CPGE  
-> > Algorithmic 
-> > Theory of computation  
-> > Programming in Python, C, and OCaml 
+>   - Algorithmic 
+>   - Theory of computation  
+>   - Programming in Python, C, and OCaml 
 
 ## Diploma
 > Bachelor in computer science \
