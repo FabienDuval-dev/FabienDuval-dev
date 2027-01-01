@@ -24,9 +24,9 @@
 >   - Theory of computation 
 >   - Programming in Python, C, and OCaml 
 >
-> Diploma in web development 
->  - Specialization in Java (back-end in Spring Boot) 
->  - Currently continuing my training in web development 
+> - Bachelor in computer science
+> - Diploma in web development 
+> - Current training in cybersecurity
 
 ## Social media
 > Facebook page \
