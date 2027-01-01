@@ -18,15 +18,15 @@
 >    - Towards a world of peace and happiness
 
 ## Computer science
-> I began programming at 12 years old, in QBASIC \
-> I worked the computer science program of  French CPGE 
->   - Algorithmics 
->   - Theory of computation 
->   - Programming in Python, C, and OCaml 
+> - I began programming at 12 years old, in QBASIC \
+> - I worked the computer science program of  French CPGE \ 
+>   - Algorithmics \
+>   - Theory of computation \ 
+>   - Programming in Python, C, and OCaml \
 >
-> - Bachelor in computer science
-> - Diploma in web development 
-> - Current training in cybersecurity
+> - Bachelor in computer science \
+> - Diploma in web development \
+> - Current training in cybersecurity \
 
 ## Social media
 > Facebook page \
